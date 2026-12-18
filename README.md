@@ -1,1 +1,13 @@
 # Shelter-Animals-Case-Study
+
+## Introduction
+
+Due to an agreement with the ASPCA and SAC, I cannot make my work public. However, I can describe the objective of this project and my contributions towards that goal.
+
+## Objectives
+
+The goal of this project was to impute animal shelter counts for months in which shelters did not report using machine learning. The data was provided by the SAC, which is a program of the ASPCA.
+
+## Data Preparation and Preprocessing
+
+Since the data was not polished when it was provided to our team, a large degree of effort was put into cleaning the data and making it ready for machine learning. Firstly, we had two large subsets of the data that we had to  prepare to model for: partially reported (shelters that had reported animal counts in the past) and unreported (shelters that had not done so). Because of the nature of the data, we could not use a standard train-test split for modeling, nor could we use a randomized 5-fold cross validation. Instead, we divided the training and testing data using a method that essentially used shelter's missingness patterns and held out whole shelters for the test set to ensure we had the most optimal data to model on. 
